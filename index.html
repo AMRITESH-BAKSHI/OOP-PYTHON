@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shinchan: Candy Quest</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div class="hud">
+      <div class="hud-row">
+        <div id="score">Candy: 0</div>
+        <div id="health">Health: 100</div>
+        <div id="energy">Energy: 100</div>
+      </div>
+      <div class="bars">
+        <div class="bar-label">Health</div>
+        <div class="bar health"><div class="fill" id="healthFill"></div></div>
+        <div class="bar-label">Energy</div>
+        <div class="bar energy"><div class="fill" id="energyFill"></div></div>
+      </div>
+    </div>
+  </div>
+  <canvas id="game"></canvas>
+
+  <div id="overlay" class="hidden">
+    <div class="panel">
+      <h1>Shinchan: Candy Quest</h1>
+      <p>Move with WASD or Arrow Keys. Hold Space to fire the Action Beam.</p>
+      <p>Collect candy. Avoid monsters or blast them. Find Nanako to fully recharge energy.</p>
+      <button id="startBtn">Start</button>
+    </div>
+  </div>
+
+  <div id="gameover" class="hidden">
+    <div class="panel">
+      <h2>Game Over</h2>
+      <p id="finalScore"></p>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+
+  <script src="./game.js"></script>
+</body>
+</html>
